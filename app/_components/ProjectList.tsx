@@ -6,7 +6,7 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
 import Image from 'next/image';
-import React, { useRef, useState, MouseEvent } from 'react';
+import React, { useRef, useState } from 'react';
 import Project from './Project';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -30,7 +30,7 @@ const ProjectList = () => {
                 return;
             }
 
-            const handleMouseMove = contextSafe?.((e: MouseEvent) => {
+            const handleMouseMove = contextSafe?.((e: globalThis.MouseEvent) => {
                 if (!containerRef.current) return;
                 if (!imageContainer.current) return;
 
@@ -63,7 +63,7 @@ const ProjectList = () => {
                     duration: 1,
                     opacity: 1,
                 });
-            }) as any;
+            }) as EventListener;
 
             window.addEventListener('mousemove', handleMouseMove);
 

@@ -23,7 +23,7 @@ const TransitionLink = ({
     const { contextSafe } = useGSAP(() => {});
 
     const handleLinkClick = contextSafe(
-        async (e: React.MouseEvent<HTMLAnchorElement>) => {
+        (e: React.MouseEvent<HTMLAnchorElement>) => {
             e.preventDefault();
 
             gsap.set('.page-transition', { yPercent: 100 });
@@ -36,11 +36,14 @@ const TransitionLink = ({
                 duration: 0.3,
             });
 
-            tl.then(() => {
+            void tl.then(() => {
                 if (back) {
                     router.back();
                 } else if (href) {
-                    router.push(href.toString());
+                    router.push(
+                        (typeof href === 'string' ? href : href.pathname) ||
+                            '/',
+                    );
                 } else if (onClick) {
                     onClick(e);
                 }
