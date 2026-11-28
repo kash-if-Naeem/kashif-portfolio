@@ -19,22 +19,40 @@ export const MY_STACK = {
         { name: 'JavaScript', icon: '/logo/js.png' },
         { name: 'TypeScript', icon: '/logo/ts.png' },
         { name: 'React', icon: '/logo/react.png' },
+        { name: 'Next.js', icon: '/logo/next.png' },
+        { name: 'Svelte', icon: '/logo/svelte.svg' },
+        { name: 'SvelteKit', icon: '/logo/svelte.svg' },
         { name: 'Angular', icon: '/logo/angular2.png' },
+        { name: 'Tailwind CSS', icon: '/logo/tailwind.png' },
         { name: 'Bootstrap', icon: '/logo/bootstrap.svg' },
         { name: 'HTML', icon: '/logo/html.jpg' },
         { name: 'CSS', icon: '/logo/css3.png' },
     ],
+    mobile: [
+        { name: 'Flutter', icon: '/logo/flutter.svg' },
+        { name: 'Dart', icon: '/logo/dart.svg' },
+    ],
     backend: [
         { name: 'C#', icon: '/logo/csharp.png' },
+        { name: '.NET', icon: '/logo/dotnet.png' },
         { name: 'Node.js', icon: '/logo/node.png' },
         { name: 'Express.js', icon: '/logo/express.png' },
+        { name: 'GraphQL', icon: '/logo/graphql.svg' },
+        { name: 'Zod', icon: '/logo/zod.svg' },
     ],
     database: [
+        { name: 'SQL Server', icon: '/logo/microsoftsqlserver.svg' },
         { name: 'MySQL', icon: '/logo/mysql.svg' },
         { name: 'MongoDB', icon: '/logo/mongodb.svg' },
+        { name: 'Prisma', icon: '/logo/prisma.png' },
+        { name: 'Supabase', icon: '/logo/supabase.svg' },
+        { name: 'PostgreSQL', icon: '/logo/postgreSQL.png' },
     ],
     Testing: [
         { name: 'Cypress', icon: '/logo/cypress.svg' },
+        { name: 'Vitest', icon: '/logo/vitest.svg' },
+        { name: 'Playwright', icon: '/logo/playwright.svg' },
+        { name: 'Jasmine', icon: '/logo/jasmine.svg' },
         { name: 'Selenium', icon: '/logo/selenium.png' },
         { name: 'Mocha', icon: '/logo/mocha.png' },
         { name: 'Chai', icon: '/logo/chai.png' },
@@ -42,6 +60,12 @@ export const MY_STACK = {
     tools: [
         { name: 'Git', icon: '/logo/git.png' },
         { name: 'Azure DevOps', icon: '/logo/azure.jpeg' },
+        { name: 'Vercel', icon: '/logo/vercel.svg' },
+        { name: 'Vite', icon: '/logo/vite.svg' },
+        { name: 'pnpm', icon: '/logo/pnpm.svg' },
+        { name: 'GitHub Actions', icon: '/logo/githubactions.svg' },
+        { name: 'Docker', icon: '/logo/docker.svg' },
+        { name: 'New Relic', icon: '/logo/newrelic.svg' },
         { name: 'Postman', icon: '/logo/postman.png' },
         { name: 'GitHub Copilot', icon: '/logo/github-copilot.png' },
         { name: 'Claude AI', icon: '/logo/claudeai.png' },
@@ -50,6 +74,207 @@ export const MY_STACK = {
 };
 
 export const PROJECTS: IProject[] = [
+    {
+        title: 'Orrick',
+        slug: 'orrick',
+        liveUrl: '',
+        sourceCode: '',
+        year: 2026,
+        description: `
+      A central platform for non-profit organizations to store and view data about the individuals they serve. This is the modern version of empowOR, currently in progress.<br/><br/>
+
+      Key Features:<br/>
+      <ul>
+        <li>🗂️ Central Records: One place for NPOs to store and view individual data</li>
+        <li>🔄 Modernized Experience: Rebuilt from the legacy empowOR platform</li>
+      </ul><br/>
+
+      Technical Highlights:
+      <ul>
+        <li>Angular frontend</li>
+        <li>.NET backend</li>
+      </ul>
+      `,
+        role: `
+      Developer (in progress)<br/>
+      Building the Angular frontend and .NET backend as the modern successor to empowOR.
+      `,
+        techStack: ['Angular', '.NET', 'TypeScript'],
+        thumbnail: '',
+        longThumbnail: '',
+        images: [],
+    },
+
+    {
+        title: 'empowOR',
+        slug: 'empowor',
+        liveUrl: '',
+        sourceCode: '',
+        year: 2026,
+        description: `
+      A legacy central platform for non-profit organizations to store and view data about the individuals they serve.<br/><br/>
+
+      Key Features:<br/>
+      <ul>
+        <li>🗂️ Central Records: One place for NPOs to store and view individual data</li>
+        <li>🏢 Multi-Organization: Supports multiple non-profit organizations</li>
+      </ul><br/>
+
+      Technical Highlights:
+      <ul>
+        <li>ASP.NET Web Forms with Telerik RadControls</li>
+        <li>SQL Server database</li>
+      </ul>
+      `,
+        role: `
+      Developer<br/>
+      Worked on the legacy Web Forms platform, and is now carrying its functionality into Orrick.
+      `,
+        techStack: ['ASP.NET Web Forms', 'Telerik RadControls', 'C#', 'SQL Server'],
+        thumbnail: '',
+        longThumbnail: '',
+        images: [],
+    },
+
+    {
+        title: 'Danial Medicine Center',
+        slug: 'danial-medicine-center',
+        liveUrl: 'https://danialmedicinecenter.com',
+        sourceCode: 'https://github.com/kash-if-Naeem/DMC',
+        year: 2026,
+        description: `
+      Corporate website for Danial Medicine Center, a pharmaceutical and medical distributor in Toba Tek Singh, Punjab, Pakistan, founded in 2007.<br/><br/>
+
+      Key Features:<br/>
+      <ul>
+        <li>💊 Services: Pharmaceuticals, medical consumables, cold chain logistics, and bulk institutional supply</li>
+        <li>🤝 Partners & Team: Partner pharma companies and sales team pages</li>
+        <li>🏭 Facility Showcase: Warehouse and office photos</li>
+        <li>📍 Office Map: Interactive location map with click-to-call contact options</li>
+        <li>🔎 SEO: Metadata, Open Graph, sitemap, robots, and structured data for local business</li>
+      </ul><br/>
+
+      Technical Highlights:
+      <ul>
+        <li>Static export with Next.js 14 (App Router), so it deploys to any static host</li>
+        <li>Tailwind CSS design system with brand colors and Inter font via next/font</li>
+        <li>react-leaflet with OpenStreetMap, no API key required</li>
+      </ul>
+      `,
+        role: `
+      Frontend Developer<br/>
+      Built the site and its SEO setup, from page design to structured data.
+      `,
+        techStack: [
+            'Next.js 14',
+            'React',
+            'TypeScript',
+            'Tailwind CSS',
+            'react-leaflet',
+            'Lucide Icons',
+        ],
+        thumbnail: '/projects/dmc-1.png',
+        longThumbnail: '/projects/dmc-2.png',
+        images: ['/projects/dmc-1.png', '/projects/dmc-2.png'],
+    },
+
+    {
+        title: 'Kitpulse Finance Calculators',
+        slug: 'kitpulse',
+        liveUrl: 'https://kitpulse.net',
+        sourceCode: '',
+        year: 2026,
+        description: `
+      A collection of 26 financial calculators aimed at underserved long-tail questions, such as freelancer tax, solo 401(k) vs SEP IRA, and debt payoff. Every calculator loads with example numbers, and results can be shared by URL or compared side by side.<br/><br/>
+
+      Key Features:<br/>
+      <ul>
+        <li>🧮 26 Calculators: Freelancer and side-hustle tax, retirement, mortgage, debt, and more</li>
+        <li>⚡ Instant Results: Pre-filled inputs show a real result on first load</li>
+        <li>🔗 Shareable URLs: Inputs sync to query parameters</li>
+        <li>⚖️ Comparisons: Side-by-side scenario comparison and saved scenarios in localStorage</li>
+        <li>♿ Accessible: Inline validation with human-readable error messages</li>
+      </ul><br/>
+
+      Technical Highlights:
+      <ul>
+        <li>Static export with Next.js (App Router) and Tailwind CSS</li>
+        <li>One shared calculator engine and registry, so every page has the same quality</li>
+        <li>Vitest test suites for each calculator's math</li>
+        <li>No backend, database, or accounts</li>
+      </ul>
+      `,
+        role: `
+      Creator & Developer<br/>
+      Designed the product and built the calculator engine, UI, SEO setup, and deployment.
+      `,
+        techStack: [
+            'Next.js',
+            'TypeScript',
+            'Tailwind CSS',
+            'Radix UI',
+            'Vitest',
+            'Cloudflare Pages',
+        ],
+        thumbnail: '/projects/kitpulse-1.png',
+        longThumbnail: '/projects/kitpulse-1.png',
+        images: ['/projects/kitpulse-1.png'],
+    },
+
+    {
+        title: 'ConfigGuard',
+        slug: 'configguard',
+        liveUrl: 'https://configuard.vercel.app',
+        sourceCode: '',
+        year: 2026,
+        description: `
+      A local-first security analyzer for AI coding assistants (Claude Code and Cursor). It reads assistant settings, MCP servers, skills and instruction files on your machine and reports leaked secrets, wide-open permissions and risky MCP servers, with secrets redacted. Scans are offline; sync to the dashboard is optional and asks first.<br/><br/>
+
+      Key Features:<br/>
+      <ul>
+        <li>🔍 34 Security Rules: Across secrets, permissions, MCP servers, skills and instructions, and configuration health</li>
+        <li>🔑 Secret Redaction: Values are redacted before any output exists, and validated in tests</li>
+        <li>🧾 Reports: Terminal, JSON and HTML reports, plus a CI gate with <code>--fail-on</code></li>
+        <li>🛠️ Safe Fixes: <code>configguard fix</code> previews changes, asks per change and keeps a verified backup</li>
+        <li>🤖 Optional AI Advisor: Anthropic-backed explanations that only see rule IDs, never file contents</li>
+        <li>📊 Web Dashboard: Scan history, findings triage, advisor and report downloads</li>
+        <li>☁️ Opt-in Sync: Uploads sanitised findings to Supabase with row-level security and token-based CLI login</li>
+      </ul><br/>
+
+      Technical Highlights:
+      <ul>
+        <li>pnpm monorepo: Node.js 22+ CLI in TypeScript (commander, Zod, tsdown) and a SvelteKit 3 web app</li>
+        <li>Supabase Postgres with row-level security on every table, and uploads through a security-definer function with rate limits and idempotent ingest</li>
+        <li>212 Vitest tests and 21 Playwright scenarios, with axe accessibility checks on every page</li>
+        <li>Hardened CSP, HSTS and session cookies, with fixes from an independent security review</li>
+        <li>GitHub Actions CI on Ubuntu, macOS and Windows, with gitleaks secret scanning</li>
+        <li>Deployed on Vercel</li>
+      </ul>
+      `,
+        role: `
+      Creator<br/>
+      Designed and built the CLI, rule engine, reports, dashboard and sync backend end to end.
+      `,
+        techStack: [
+            'Node.js 22+',
+            'TypeScript',
+            'pnpm',
+            'SvelteKit 3',
+            'Svelte 5',
+            'Tailwind CSS 4',
+            'Supabase',
+            'PostgreSQL',
+            'Zod',
+            'Vitest',
+            'Playwright',
+            'GitHub Actions',
+            'Vercel',
+        ],
+        thumbnail: '/projects/configguard-1.webp',
+        longThumbnail: '/projects/configguard-2.webp',
+        images: ['/projects/configguard-1.webp', '/projects/configguard-2.webp'],
+    },
+
     {
         title: 'Allianz Inspection Hub',
         slug: 'inspection-hub',

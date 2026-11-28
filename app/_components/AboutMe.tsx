@@ -55,7 +55,7 @@ const AboutMe = () => {
         <section className="pb-section" id="about-me">
             <div className="container" ref={container}>
                 <h2 className="text-4xl md:text-6xl font-thin mb-20 slide-up-and-fade">
-                    Experienced Software Developer | 5+ Years in Full Stack &
+                    Experienced Software Developer | 6+ Years in Full Stack &
                     Automation
                 </h2>
 
@@ -72,14 +72,17 @@ const AboutMe = () => {
                     <div className="md:col-span-7">
                         <div className="text-lg text-muted-foreground max-w-[600px]">
                             <p className="slide-up-and-fade">
-                                I am a passionate software developer with over 5
+                                I am a passionate software developer with over 6
                                 years of experience delivering robust, scalable,
                                 and user-centric solutions. My expertise spans
-                                frontend and backend development, automation,
-                                and testing.
+                                frontend and backend development, mobile, automation,
+                                and testing, with work across Angular, React,
+                                Svelte, Next.js, .NET and Flutter.
                             </p>
                             <p className="mt-3 slide-up-and-fade">
-                                I have successfully delivered 5+ major projects,
+                                I have delivered 11+ projects, from enterprise
+                                platforms for non-profit organizations to public
+                                products like ConfigGuard and Kitpulse,
                                 collaborating with cross-functional teams to
                                 drive business value. My approach emphasizes
                                 clean code, automation, and continuous

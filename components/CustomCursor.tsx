@@ -23,7 +23,7 @@ const CustomCursor = () => {
                 duration: 0.25,
                 opacity: 1,
             });
-        }) as any;
+        }) as EventListener;
 
         window.addEventListener('mousemove', handleMouseMove);
 

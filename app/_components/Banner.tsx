@@ -50,10 +50,11 @@ const Banner = () => {
                         <span className="font-medium text-foreground">
                             Kashif
                         </span>
-                        . A passionate Software Developer with 5+ years of
+                        . A passionate Software Developer with 6+ years of
                         experience in full stack development, automation, and
                         testing. I build robust, scalable, and user-focused
-                        solutions for web and enterprise.
+                        solutions for web and enterprise, from Angular and .NET
+                        platforms to my own Svelte and Next.js products.
                     </p>
                     <Button
                         as="link"
@@ -68,7 +69,7 @@ const Banner = () => {
                 <div className="md:absolute bottom-[10%] right-[4%] flex md:flex-col gap-4 md:gap-8 text-center md:text-right">
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            5+
+                            6+
                         </h5>
                         <p className="text-muted-foreground">
                             Years of Experience
@@ -76,7 +77,7 @@ const Banner = () => {
                     </div>
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            5+
+                            11+
                         </h5>
                         <p className="text-muted-foreground">
                             Completed Projects

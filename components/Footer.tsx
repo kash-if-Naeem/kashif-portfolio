@@ -1,6 +1,6 @@
 import { GENERAL_INFO } from '@/lib/data';
 
-const Footer = async () => {
+const Footer = () => {
     return (
         <footer className="text-center pb-5" id="contact">
             <div className="container">
